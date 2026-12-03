@@ -1,0 +1,12 @@
+{
+  "name": "Sakura Food",
+  "short_name": "Sakura",
+  "description": "Taste the authentic flavours of Japan",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fff8ef",
+  "theme_color": "#d93636",
+  "icons": [
+    { "src": "/pwa.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
